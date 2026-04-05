@@ -11,7 +11,8 @@ for intelligent trend analysis and semantic search.
 
 ## Architecture
 
-![Architecture Diagram](architecture.png)
+<img width="825" height="677" alt="architecture diagram of project" src="https://github.com/user-attachments/assets/49d8fb41-810c-4097-8f47-90310a1d536f" />
+
 
 ## Pipeline Layers
 
