@@ -53,7 +53,7 @@ for intelligent trend analysis and semantic search.
 ## Author
 
 **Warda Iftikhar** — Learning Data Engineering & AI Engineering
-https://www.linkedin.com/in/warda-iftikhar-791310258/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/warda-iftikhar-791310258/)
 
 ## Learning Journey
 
